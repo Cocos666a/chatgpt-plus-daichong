@@ -281,18 +281,22 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计公开文章**：103 篇（同文多平台各算 1 篇）
-- **覆盖平台**：CSDN 36 · 知乎 26 · 掘金 24 · 简书 16 · 百家号 1
-- **题材分布**：AI 短剧工作流 49 · 额度与降级 26 · 跨境支付排障 13 · 多模型成本 8 · 其他 7
-- **时间跨度**：2026-11-08 ~ 2026-11-30
-- **生成时间**：2026-11-30 22:33
+- **累计公开文章**：109 篇（同文多平台各算 1 篇）
+- **覆盖平台**：CSDN 37 · 知乎 28 · 掘金 25 · 简书 18 · 百家号 1
+- **题材分布**：AI 短剧工作流 53 · 额度与降级 28 · 跨境支付排障 13 · 多模型成本 8 · 其他 7
+- **时间跨度**：2026-11-08 ~ 2026-12-01
+- **生成时间**：2026-12-01 11:31
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（49 篇）
+### AI 短剧工作流（53 篇）
 
+- `2026-12-01` **简书** · [AI 短剧工作流为什么突然成了小团队的标配](https://www.jianshu.com/p/a91b191b5bae)
+- `2026-12-01` **知乎** · [AI 短剧工作流为什么突然成了小团队的标配](https://zhuanlan.zhihu.com/p/2111040343240134720)
+- `2026-12-01` **掘金** · [AI 短剧工作流为什么突然成了小团队的标配](https://juejin.cn/post/7710148044738101284)
+- `2026-12-01` **CSDN** · [AI 短剧工作流为什么突然成了小团队的标配](https://blog.csdn.net/liangliang103377/article/details/171706855)
 - `2026-11-29` **知乎** · [AI短剧工作流为什么突然成了小团队的标配](https://zhuanlan.zhihu.com/p/2110314908940293746)
 - `2026-11-29` **CSDN** · [AI短剧工作流为什么突然成了小团队的标配](https://blog.csdn.net/liangliang103377/article/details/171593898)
 - `2026-11-28` **知乎** · [AI短剧工作流为什么突然火了，真正卡人的是这三步](https://zhuanlan.zhihu.com/p/2109952154899314129)
@@ -343,10 +347,12 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-09` **CSDN** · [AI 短剧工作流为什么突然火了，我跑了三个月](https://blog.csdn.net/liangliang103377/article/details/170346237)
 - `2026-11-08` **CSDN** · [AI 短剧工作流为什么突然火了：卡点不在模型在订阅](https://blog.csdn.net/liangliang103377/article/details/170249285)
 
-### 额度与降级（26 篇）
+### 额度与降级（28 篇）
 
+- `2026-12-01` **简书** · [ChatGPT 订阅额度用完了会怎样，兜底有哪几条路](https://www.jianshu.com/p/7e9923a21f45)
+- `2026-12-01` **知乎** · [ChatGPT 订阅额度用完了会怎样，兜底有哪几条路](https://zhuanlan.zhihu.com/p/2111038250827650146)
+- `2026-12-01` **百家号** · [ChatGPT 订阅额度用完了会怎样，兜底有哪几条路](https://baijiahao.baidu.com/builder/rc/clue?aside=0&footer=true&from=news&firstPublish=undefined&word_bag_id=null)
 - `2026-11-30` **知乎** · [ChatGPT 订阅额度用完了会怎样，备用方案怎么安排](https://zhuanlan.zhihu.com/p/2110842237190000653)
-- `2026-11-30` **百家号** · [ChatGPT 订阅额度用完了会怎样，备用方案怎么安排](https://baijiahao.baidu.com/builder/rc/clue?aside=0&footer=true&from=news&firstPublish=undefined&word_bag_id=null)
 - `2026-11-29` **知乎** · [ChatGPT 订阅额度用完了会怎样](https://zhuanlan.zhihu.com/p/2110312815554778807)
 - `2026-11-28` **知乎** · [ChatGPT 订阅额度用完了会怎样？不同套餐的兜底差在哪](https://zhuanlan.zhihu.com/p/2109950060549124150)
 - `2026-11-26` **知乎** · [ChatGPT 订阅额度用完了会怎样，兜底方案怎么排](https://zhuanlan.zhihu.com/p/2109226046415451330)
