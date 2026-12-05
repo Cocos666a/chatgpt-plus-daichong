@@ -281,17 +281,18 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计文章**：71 篇
-- **题材分布**：AI 短剧工作流 25 · 额度与降级 17 · 跨境支付排障 13 · 多模型成本 9 · 其他 7
-- **时间跨度**：2026-11-08 ~ 2026-12-04
-- **生成时间**：2026-12-04 11:30
+- **累计文章**：73 篇
+- **题材分布**：AI 短剧工作流 26 · 额度与降级 17 · 跨境支付排障 14 · 多模型成本 9 · 其他 7
+- **时间跨度**：2026-11-08 ~ 2026-12-05
+- **生成时间**：2026-12-05 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（25 篇）
+### AI 短剧工作流（26 篇）
 
+- `2026-12-05` [AI 短剧工作流为什么突然被非专业团队大量采用](https://blog.csdn.net/liangliang103377/article/details/171891651)
 - `2026-12-04` [AI 短剧工作流为什么突然火了，卡点其实不在模型](https://blog.csdn.net/liangliang103377/article/details/171848171)
 - `2026-12-02` [AI短剧工作流为什么突然火了，真正卡住的是后半段](https://blog.csdn.net/liangliang103377/article/details/171753217)
 - `2026-12-01` [AI 短剧工作流为什么突然成了小团队的标配](https://blog.csdn.net/liangliang103377/article/details/171706855)
@@ -320,7 +321,7 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 
 ### 额度与降级（17 篇）
 
-- `2026-12-04` [ChatGPT 订阅额度用完了会怎样，兜底怎么排](https://zhuanlan.zhihu.com/p/2112124421041406520)
+- `2026-12-04` [ChatGPT 订阅额度用完了会怎样，兜底怎么排](https://blog.csdn.net/liangliang103377/article/details/171847555)
 - `2026-12-02` [ChatGPT 订阅额度用完了会怎样，兜底方案怎么排](https://zhuanlan.zhihu.com/p/2111399773613904162)
 - `2026-12-01` [ChatGPT 订阅额度用完了会怎样，兜底有哪几条路](https://www.jianshu.com/p/7e9923a21f45)
 - `2026-11-30` [ChatGPT 订阅额度用完了会怎样，备用方案怎么安排](https://zhuanlan.zhihu.com/p/2110842237190000653)
@@ -338,8 +339,9 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-15` [ChatGPT 订阅额度用完了会怎样：三种兜底路径的差别](https://www.jianshu.com/p/0fa5e346b5eb)
 - `2026-11-14` [ChatGPT 订阅额度用完了会怎样？兜底方案怎么排](https://www.jianshu.com/p/b5e2b57cb8cd)
 
-### 跨境支付排障（13 篇）
+### 跨境支付排障（14 篇）
 
+- `2026-12-05` [ChatGPT Plus 续费失败怎么排查](https://blog.csdn.net/liangliang103377/article/details/171891117)
 - `2026-11-30` [跨境订阅支付与对账中四个容易静默失败的环节](https://blog.csdn.net/liangliang103377/article/details/171668593)
 - `2026-11-29` [跨境订阅扣款成功却未开通的四个静默失败点](https://blog.csdn.net/liangliang103377/article/details/171593150)
 - `2026-11-28` [跨境订阅支付的四个静默失败点](https://blog.csdn.net/liangliang103377/article/details/171552336)
