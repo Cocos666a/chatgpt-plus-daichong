@@ -281,17 +281,18 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计文章**：80 篇
-- **题材分布**：AI 短剧工作流 28 · 额度与降级 17 · 跨境支付排障 14 · 其他 11 · 多模型成本 10
-- **时间跨度**：2026-11-08 ~ 2026-12-09
-- **生成时间**：2026-12-09 11:30
+- **累计文章**：83 篇
+- **题材分布**：AI 短剧工作流 29 · 额度与降级 17 · 跨境支付排障 15 · 其他 12 · 多模型成本 10
+- **时间跨度**：2026-11-08 ~ 2026-12-10
+- **生成时间**：2026-12-10 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（28 篇）
+### AI 短剧工作流（29 篇）
 
+- `2026-12-10` [AI 短剧工作流为什么突然火了（12月补充）](https://blog.csdn.net/liangliang103377/article/details/172165298)
 - `2026-12-09` [AI 短剧工作流为什么突然火了：12月这波成本变化](https://blog.csdn.net/liangliang103377/article/details/172100543)
 - `2026-12-07` [AI 短剧工作流为什么突然火了：创作者侧的三个真实变化](https://blog.csdn.net/liangliang103377/article/details/171964901)
 - `2026-12-05` [AI 短剧工作流为什么突然被非专业团队大量采用](https://blog.csdn.net/liangliang103377/article/details/171891651)
@@ -341,8 +342,9 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-15` [ChatGPT 订阅额度用完了会怎样：三种兜底路径的差别](https://www.jianshu.com/p/0fa5e346b5eb)
 - `2026-11-14` [ChatGPT 订阅额度用完了会怎样？兜底方案怎么排](https://www.jianshu.com/p/b5e2b57cb8cd)
 
-### 跨境支付排障（14 篇）
+### 跨境支付排障（15 篇）
 
+- `2026-12-09` [跨境订阅续费失败的四个静默失败点](https://blog.csdn.net/liangliang103377/article/details/172121650)
 - `2026-12-05` [ChatGPT Plus 续费失败怎么排查](https://blog.csdn.net/liangliang103377/article/details/171891117)
 - `2026-11-30` [跨境订阅支付与对账中四个容易静默失败的环节](https://blog.csdn.net/liangliang103377/article/details/171668593)
 - `2026-11-29` [跨境订阅扣款成功却未开通的四个静默失败点](https://blog.csdn.net/liangliang103377/article/details/171593150)
@@ -371,9 +373,10 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-10` [多模型 API 比价时 token 口径不统一的三个隐蔽坑](https://juejin.cn/post/7706071978549854250)
 - `2026-11-09` [多模型 API 成本对比：token 口径统一的三个坑](https://juejin.cn/post/7705271482867761215)
 
-### 其他（11 篇）
+### 其他（12 篇）
 
-- `2026-12-09` [ChatGPT 付款银行卡被拒怎么排查？先看三方是否自洽](https://zhuanlan.zhihu.com/p/2113936267658516403)
+- `2026-12-10` [换手机之后 ChatGPT 订阅还在吗](https://blog.csdn.net/liangliang103377/article/details/172164434)
+- `2026-12-09` [ChatGPT 付款银行卡被拒怎么排查？先看三方是否自洽](https://www.jianshu.com/p/d135b03a74ea)
 - `2026-12-08` [ChatGPT 订阅能不能开发票，个人和企业差在哪](https://blog.csdn.net/liangliang103377/article/details/172035870)
 - `2026-12-06` [ChatGPT Pro 和 Plus 差在哪，多花的钱值不值](https://www.jianshu.com/p/6edfec9b27f3)
 - `2026-12-06` [REA 和 Antigravity 的逆向能力为什么突然火了](https://blog.csdn.net/liangliang103377/article/details/171929032)
