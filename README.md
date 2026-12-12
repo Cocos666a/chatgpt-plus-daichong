@@ -284,7 +284,7 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - **累计文章**：86 篇
 - **题材分布**：AI 短剧工作流 30 · 额度与降级 17 · 跨境支付排障 16 · 其他 13 · 多模型成本 10
 - **时间跨度**：2026-11-08 ~ 2026-12-11
-- **生成时间**：2026-12-11 11:30
+- **生成时间**：2026-12-12 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
@@ -292,7 +292,7 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 <!-- ARTICLES:START -->
 ### AI 短剧工作流（30 篇）
 
-- `2026-12-11` [AI 短剧工作流为什么突然火了：第2周的成本复盘](https://zhuanlan.zhihu.com/p/2114663853317531360)
+- `2026-12-11` [AI 短剧工作流为什么突然火了：第2周的成本复盘](https://blog.csdn.net/liangliang103377/article/details/172231932)
 - `2026-12-10` [AI 短剧工作流为什么突然火了（12月补充）](https://blog.csdn.net/liangliang103377/article/details/172165298)
 - `2026-12-09` [AI 短剧工作流为什么突然火了：12月这波成本变化](https://blog.csdn.net/liangliang103377/article/details/172100543)
 - `2026-12-07` [AI 短剧工作流为什么突然火了：创作者侧的三个真实变化](https://blog.csdn.net/liangliang103377/article/details/171964901)
@@ -377,7 +377,7 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 
 ### 其他（13 篇）
 
-- `2026-12-11` [ChatGPT Plus 涨价了吗，现在月度成本到底怎么算](https://zhuanlan.zhihu.com/p/2114661754949066893)
+- `2026-12-11` [ChatGPT Plus 涨价了吗，现在月度成本到底怎么算](https://www.jianshu.com/p/aa7cfbe0e61b)
 - `2026-12-10` [换手机之后 ChatGPT 订阅还在吗](https://www.jianshu.com/p/cf85cadefd30)
 - `2026-12-09` [ChatGPT 付款银行卡被拒怎么排查？先看三方是否自洽](https://www.jianshu.com/p/d135b03a74ea)
 - `2026-12-08` [ChatGPT 订阅能不能开发票，个人和企业差在哪](https://blog.csdn.net/liangliang103377/article/details/172035870)
