@@ -281,18 +281,21 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计文章**：90 篇
-- **题材分布**：AI 短剧工作流 31 · 额度与降级 19 · 跨境支付排障 16 · 其他 14 · 多模型成本 10
-- **时间跨度**：2026-11-08 ~ 2026-12-15
-- **生成时间**：2026-12-15 11:30
+- **累计文章**：94 篇
+- **题材分布**：AI 短剧工作流 34 · 额度与降级 19 · 跨境支付排障 16 · 其他 15 · 多模型成本 10
+- **时间跨度**：2026-11-08 ~ 2026-12-16
+- **生成时间**：2026-12-16 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（31 篇）
+### AI 短剧工作流（34 篇）
 
-- `2026-12-15` [AI 短剧工作流为什么突然火了，普通人该怎么用](https://zhuanlan.zhihu.com/p/2116112566523122451)
+- `2026-12-16` [AI 短剧工作流订阅账单为什么容易超预算？怎么排查](https://zhuanlan.zhihu.com/p/2116475732742481821)
+- `2026-12-16` [AI 短剧工作流账单复现：三处隐蔽计费漂移](https://blog.csdn.net/liangliang103377/article/details/172545663)
+- `2026-12-16` [AI 短剧工作流突然火了，订阅账单里的坑怎么查](https://www.jianshu.com/p/9a2c34b0a54a)
+- `2026-12-15` [AI 短剧工作流为什么突然火了，普通人该怎么用](https://blog.csdn.net/liangliang103377/article/details/172482158)
 - `2026-12-11` [AI 短剧工作流为什么突然火了：第2周的成本复盘](https://blog.csdn.net/liangliang103377/article/details/172231932)
 - `2026-12-10` [AI 短剧工作流为什么突然火了（12月补充）](https://blog.csdn.net/liangliang103377/article/details/172165298)
 - `2026-12-09` [AI 短剧工作流为什么突然火了：12月这波成本变化](https://blog.csdn.net/liangliang103377/article/details/172100543)
@@ -378,9 +381,10 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-10` [多模型 API 比价时 token 口径不统一的三个隐蔽坑](https://juejin.cn/post/7706071978549854250)
 - `2026-11-09` [多模型 API 成本对比：token 口径统一的三个坑](https://juejin.cn/post/7705271482867761215)
 
-### 其他（14 篇）
+### 其他（15 篇）
 
-- `2026-12-15` [Claude 和 ChatGPT 该选哪个](https://zhuanlan.zhihu.com/p/2116110462836291479)
+- `2026-12-16` [Gemini Advanced 值得订阅吗](https://blog.csdn.net/liangliang103377/article/details/172544810)
+- `2026-12-15` [Claude 和 ChatGPT 该选哪个](https://blog.csdn.net/liangliang103377/article/details/172481263)
 - `2026-12-11` [ChatGPT Plus 涨价了吗，现在月度成本到底怎么算](https://www.jianshu.com/p/aa7cfbe0e61b)
 - `2026-12-10` [换手机之后 ChatGPT 订阅还在吗](https://www.jianshu.com/p/cf85cadefd30)
 - `2026-12-09` [ChatGPT 付款银行卡被拒怎么排查？先看三方是否自洽](https://www.jianshu.com/p/d135b03a74ea)
