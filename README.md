@@ -281,17 +281,18 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计文章**：95 篇
-- **题材分布**：AI 短剧工作流 34 · 额度与降级 19 · 其他 16 · 跨境支付排障 16 · 多模型成本 10
-- **时间跨度**：2026-11-08 ~ 2026-12-17
-- **生成时间**：2026-12-18 11:30
+- **累计文章**：97 篇
+- **题材分布**：AI 短剧工作流 35 · 额度与降级 19 · 其他 17 · 跨境支付排障 16 · 多模型成本 10
+- **时间跨度**：2026-11-08 ~ 2026-12-19
+- **生成时间**：2026-12-19 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（34 篇）
+### AI 短剧工作流（35 篇）
 
+- `2026-12-19` [AI 短剧工作流为什么突然火了：从脚本到成片的成本账单](https://blog.csdn.net/liangliang103377/article/details/172734040)
 - `2026-12-17` [AI 短剧工作流为什么突然火了](https://blog.csdn.net/liangliang103377/article/details/172617696)
 - `2026-12-16` [AI 短剧工作流账单复现：三处隐蔽计费漂移](https://blog.csdn.net/liangliang103377/article/details/172545663)
 - `2026-12-16` [AI 短剧工作流突然火了，订阅账单里的坑怎么查](https://www.jianshu.com/p/9a2c34b0a54a)
@@ -381,8 +382,9 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-10` [多模型 API 比价时 token 口径不统一的三个隐蔽坑](https://juejin.cn/post/7706071978549854250)
 - `2026-11-09` [多模型 API 成本对比：token 口径统一的三个坑](https://juejin.cn/post/7705271482867761215)
 
-### 其他（16 篇）
+### 其他（17 篇）
 
+- `2026-12-19` [ChatGPT 回答变慢了是什么原因](https://blog.csdn.net/liangliang103377/article/details/172733255)
 - `2026-12-17` [ChatGPT 网页版和 App 版到底差在哪](https://blog.csdn.net/liangliang103377/article/details/172617192)
 - `2026-12-16` [Gemini Advanced 值得订阅吗](https://blog.csdn.net/liangliang103377/article/details/172544810)
 - `2026-12-15` [Claude 和 ChatGPT 该选哪个](https://blog.csdn.net/liangliang103377/article/details/172481263)
