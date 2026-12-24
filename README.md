@@ -281,17 +281,18 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计文章**：106 篇
-- **题材分布**：AI 短剧工作流 38 · 额度与降级 21 · 其他 21 · 跨境支付排障 16 · 多模型成本 10
-- **时间跨度**：2026-11-08 ~ 2026-12-23
-- **生成时间**：2026-12-23 11:30
+- **累计文章**：109 篇
+- **题材分布**：AI 短剧工作流 39 · 其他 22 · 额度与降级 22 · 跨境支付排障 16 · 多模型成本 10
+- **时间跨度**：2026-11-08 ~ 2026-12-24
+- **生成时间**：2026-12-24 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（38 篇）
+### AI 短剧工作流（39 篇）
 
+- `2026-12-24` [AI 短剧工作流为什么突然火了，跑通一遍我才知道钱花在哪](https://zhuanlan.zhihu.com/p/2119374301438670780)
 - `2026-12-23` [AI短剧工作流为什么突然火了：从出片到过审的链路变化](https://blog.csdn.net/liangliang103377/article/details/172931912)
 - `2026-12-22` [AI短剧工作流为什么在2026年底突然火了](https://blog.csdn.net/liangliang103377/article/details/172881886)
 - `2026-12-20` [AI 短剧工作流成本怎么算，为什么突然这么多人用？](https://www.jianshu.com/p/4e277fe3533c)
@@ -331,9 +332,10 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-09` [AI 短剧工作流为什么突然火了，我跑了三个月](https://blog.csdn.net/liangliang103377/article/details/170346237)
 - `2026-11-08` [AI 短剧工作流为什么突然火了：卡点不在模型在订阅](https://blog.csdn.net/liangliang103377/article/details/170249285)
 
-### 额度与降级（21 篇）
+### 额度与降级（22 篇）
 
 - `2026-12-23` [ChatGPT 语音和图片功能算在哪个额度里？](https://blog.csdn.net/liangliang103377/article/details/172931000)
+- `2026-12-23` [ChatGPT 语音和图片功能算在哪个额度里？实测排查记录](https://www.jianshu.com/p/cb2da5baae9d)
 - `2026-12-21` [AI 短剧工作流为什么突然火了，先卡住的是订阅额度](https://blog.csdn.net/liangliang103377/article/details/172830796)
 - `2026-12-14` [续费扣款成功但额度没到账的四个静默失败点](https://blog.csdn.net/liangliang103377/article/details/172417301)
 - `2026-12-14` [AI 短剧工作流为什么突然火了，卡住人的其实是订阅额度](https://blog.csdn.net/liangliang103377/article/details/172418165)
@@ -387,8 +389,9 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-10` [多模型 API 比价时 token 口径不统一的三个隐蔽坑](https://juejin.cn/post/7706071978549854250)
 - `2026-11-09` [多模型 API 成本对比：token 口径统一的三个坑](https://juejin.cn/post/7705271482867761215)
 
-### 其他（21 篇）
+### 其他（22 篇）
 
+- `2026-12-24` [同一个站内联系方式能注册几个 ChatGPT 账号](https://blog.csdn.net/liangliang103377/article/details/172987457)
 - `2026-12-22` [取消AI订阅后剩余周期与退款怎么算的三个隐蔽点](https://blog.csdn.net/liangliang103377/article/details/172881449)
 - `2026-12-22` [取消AI订阅后剩余周期和退款怎么算，还能用到什么时候](https://www.jianshu.com/p/57953c6548a3)
 - `2026-12-21` [ChatGPT 订阅中途能升级档位吗，差价怎么算](https://blog.csdn.net/liangliang103377/article/details/172830353)
