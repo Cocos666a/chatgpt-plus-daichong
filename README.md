@@ -281,18 +281,19 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计文章**：116 篇
-- **题材分布**：AI 短剧工作流 42 · 其他 24 · 额度与降级 22 · 跨境支付排障 18 · 多模型成本 10
-- **时间跨度**：2026-11-08 ~ 2026-12-28
-- **生成时间**：2026-12-28 11:30
+- **累计文章**：119 篇
+- **题材分布**：AI 短剧工作流 43 · 其他 24 · 额度与降级 22 · 跨境支付排障 20 · 多模型成本 10
+- **时间跨度**：2026-11-08 ~ 2026-12-29
+- **生成时间**：2026-12-29 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（42 篇）
+### AI 短剧工作流（43 篇）
 
-- `2026-12-28` [AI 短剧工作流为什么突然火了：订阅成本才是真正的分水岭](https://zhuanlan.zhihu.com/p/2120824334876931825)
+- `2026-12-29` [AI 短剧工作流为什么突然火了，成本账和后端的坑在哪](https://zhuanlan.zhihu.com/p/2121186249096573230)
+- `2026-12-28` [AI 短剧工作流为什么突然火了：订阅成本才是真正的分水岭](https://blog.csdn.net/liangliang103377/article/details/173188990)
 - `2026-12-26` [AI 短剧工作流为什么突然火了，成本到底卡在哪](https://blog.csdn.net/liangliang103377/article/details/173095918)
 - `2026-12-25` [AI 短剧工作流为什么突然火了，成本结构变了什么](https://blog.csdn.net/liangliang103377/article/details/173043856)
 - `2026-12-24` [AI 短剧工作流为什么突然火了，跑通一遍我才知道钱花在哪](https://blog.csdn.net/liangliang103377/article/details/172988308)
@@ -360,9 +361,11 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-15` [ChatGPT 订阅额度用完了会怎样：三种兜底路径的差别](https://www.jianshu.com/p/0fa5e346b5eb)
 - `2026-11-14` [ChatGPT 订阅额度用完了会怎样？兜底方案怎么排](https://www.jianshu.com/p/b5e2b57cb8cd)
 
-### 跨境支付排障（18 篇）
+### 跨境支付排障（20 篇）
 
-- `2026-12-28` [ChatGPT Plus 续费失败怎么排查（12月更新）](https://zhuanlan.zhihu.com/p/2120822161279542166)
+- `2026-12-29` [ChatGPT Plus 续费失败怎么排查（12月补充）](https://blog.csdn.net/liangliang103377/article/details/173235624)
+- `2026-12-28` [跨境订阅支付里四个不出声的失败点](https://blog.csdn.net/liangliang103377/article/details/173188396)
+- `2026-12-28` [ChatGPT Plus 续费失败怎么排查（12月更新）](https://www.jianshu.com/p/35743fd4c6d9)
 - `2026-12-24` [跨境订阅续费的四类静默失败：错误码、回调、时区、幂等](https://blog.csdn.net/liangliang103377/article/details/172995776)
 - `2026-12-11` [跨境订阅支付：成功回执背后的四个静默失败点](https://blog.csdn.net/liangliang103377/article/details/172231009)
 - `2026-12-09` [跨境订阅续费失败的四个静默失败点](https://blog.csdn.net/liangliang103377/article/details/172121650)
