@@ -281,17 +281,18 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 这个仓库同时归档了我在 **CSDN / 知乎 / 掘金 / 简书** 上发过的全部公开文章，同一篇会分发到多个平台，各平台链接都列出来，方便你挑自己习惯的站点读。
 
 <!-- STATS:START -->
-- **累计文章**：126 篇
-- **题材分布**：AI 短剧工作流 46 · 跨境支付排障 24 · 其他 24 · 额度与降级 22 · 多模型成本 10
-- **时间跨度**：2026-11-08 ~ 2027-01-01
-- **生成时间**：2027-01-01 11:30
+- **累计文章**：129 篇
+- **题材分布**：AI 短剧工作流 47 · 跨境支付排障 26 · 其他 24 · 额度与降级 22 · 多模型成本 10
+- **时间跨度**：2026-11-08 ~ 2027-01-02
+- **生成时间**：2027-01-02 11:30
 <!-- STATS:END -->
 
 > 列表由脚本从发布台账自动生成（`engine/gen_readme.py`），不是手写，不会漏项。
 
 <!-- ARTICLES:START -->
-### AI 短剧工作流（46 篇）
+### AI 短剧工作流（47 篇）
 
+- `2027-01-02` [AI 短剧工作流为什么突然火了：一月订阅账与四个翻车点](https://zhuanlan.zhihu.com/p/2122635509088401263)
 - `2027-01-01` [AI短剧工作流为什么突然火了：三条路线与真实成本](https://blog.csdn.net/liangliang103377/article/details/173370138)
 - `2026-12-31` [AI 短剧工作流为什么突然火了，我算了一遍订阅账](https://blog.csdn.net/liangliang103377/article/details/173334046)
 - `2026-12-30` [AI 短剧工作流为什么突然火了，拆一条能跑通的链路](https://blog.csdn.net/liangliang103377/article/details/173286383)
@@ -364,9 +365,11 @@ A：国内主流是支付宝等第三方支付渠道。要求你先转私人账�
 - `2026-11-15` [ChatGPT 订阅额度用完了会怎样：三种兜底路径的差别](https://www.jianshu.com/p/0fa5e346b5eb)
 - `2026-11-14` [ChatGPT 订阅额度用完了会怎样？兜底方案怎么排](https://www.jianshu.com/p/b5e2b57cb8cd)
 
-### 跨境支付排障（24 篇）
+### 跨境支付排障（26 篇）
 
+- `2027-01-02` [ChatGPT Plus 续费失败怎么排查（1月补充）](https://blog.csdn.net/liangliang103377/article/details/173402965)
 - `2027-01-01` [ChatGPT Plus 续费失败怎么排查（01月更新）](https://zhuanlan.zhihu.com/p/2122271109601154086)
+- `2027-01-01` [跨境订阅支付接入时四个不报错的静默失败点](https://blog.csdn.net/liangliang103377/article/details/173373813)
 - `2026-12-31` [ChatGPT Plus 续费失败怎么排查？按这四步定位](https://blog.csdn.net/liangliang103377/article/details/173333401)
 - `2026-12-30` [ChatGPT Plus 续费失败怎么排查](https://zhuanlan.zhihu.com/p/2121547387374146950)
 - `2026-12-30` [跨境订阅支付四个静默失败点的复现顺序](https://blog.csdn.net/liangliang103377/article/details/173285543)
